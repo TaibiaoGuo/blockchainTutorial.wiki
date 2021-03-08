@@ -1,5 +1,3 @@
-#  blockchainTutorial markdown语法规范
-
 ## 引言
 
 对于blockchainTutorial的编辑，主要需求有：
