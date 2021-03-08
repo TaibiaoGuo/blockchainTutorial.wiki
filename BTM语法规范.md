@@ -180,7 +180,7 @@ $$1 \neq 2$$
 
 ## BTM带版本管理的编写工具链
 
- * Markdown格式：扩展GFM（GitHub Flavored Markdown）；
+ * Markdown格式：BTM；
  * 推荐编辑器：`Visual Studio Code`+`Pandoc Markdown Preview`插件或`typora`；
  * 格式转换器：Pandoc（非必须）。
 
