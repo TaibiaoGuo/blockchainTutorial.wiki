@@ -105,7 +105,7 @@ BTM规范与GFM规范一致。特别规定，最多允许使用五级标题。�
 
 2. Suspendisse id sem consectetuer libero luctus adipiscing.
 
-如果要添加程序到清单中，则该清单对应部分要锁进两次，也就是2个Tab:
+如果要添加程序到清单中，则该清单对应部分要缩进两次，也就是2个Tab:
 
 ```
 * A list item with a code block:
