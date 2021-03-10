@@ -159,9 +159,45 @@ Table: 标题以Table英文冒号开头.
 
 使用成对的`*`可以对文本进行*倾斜*，使用成对的`**`可以对文本进行**加粗**。
 
-### 引用
+### 参考文献
 
-BTM规范指定BibLaTeX(.bib)作为我们管理文档参考文献的指定格式。
+BTM规范指定BibLaTeX(.bib)作为我们管理文档参考文献的指定格式。全书共用一个.bib文件`book.bib`。
+
+指定引用格式为`[@CITEKEY]`。其中`CITEKEY`为Paper、Zotero之类的文献管理软件所生成的bib文件中的标签，参考文献一般不用手工编写，可以从Google Scholar、百度学术、知网选择.bib格式的参考文献，手工粘贴或使用文献管理软件导入.bib文件中。推荐使用文献管理软件来管理参考文献。
+
+例如，`book.bib`中存在如下参考文献：
+```
+@article{saberi2019blockchain,
+  title={Blockchain technology and its relationships to sustainable supply chain management},
+  author={Saberi, Sara and Kouhizadeh, Mahtab and Sarkis, Joseph and Shen, Lejia},
+  journal={International Journal of Production Research},
+  volume={57},
+  number={7},
+  pages={2117--2135},
+  year={2019},
+  publisher={Taylor \& Francis}
+}
+```
+我们在BTM正文中只需添加[@saberi2019blockchain]即可引用该文献，并在添加引用的位置添加引用标记。
+
+### 交叉引用
+
+BTM允许图、表、公式的交叉引用标记。首先我们需要标注锚点，图后面加上 `{#fig:figname}` ，表的后面加上 `{#tbl:tablename}`，公式后加上 `{#eq:eqname}` 即可。例如：
+
+```
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+: this is a table head{#tbl:tablename}
+
+![this is a figure](path/to/figure.png){#fig:figname}
+
+$$\sqrt{x}$${#eq:eqname}
+```
+引用时与参考文献极为相似：图为 `@fig:figname`，表为 `@tbl:tabname`，公式为 `@eq:eqname` 即可。
 
 ### 数学
 
@@ -214,3 +250,11 @@ Pandoc是一种功能强大的“瑞士军刀”工具，用于在各种格式�
 Visual Studio Code是Microsoft创建的可靠，轻量级的代码编辑器。
 
 如果您不熟悉 Markdown 语法，请查看 Adam Pritchard 的 Markdown 备忘单，其中包括标准 Markdown 语法以及我们将在编辑器中使用的扩展 GFM（GitHub Flavored Markdown）。 Markdown 是一种易于学习的语法，而且，额外的好处是，您不必费心使用尖括号，打开和关闭标签等。
+
+---
+
+## 参考资料
+1. [Pandoc用户手册](https://pandoc.org/MANUAL.html)
+2. [Pandoc Markdown语法](https://pandoc.org/MANUAL.html#pandocs-markdown)
+3. [GitHub Flavored Markdown 规范](https://github.github.com/gfm/)
+4. [使用 Pandoc Markdown 进行学术论文写作](http://www.zale.site/articles/2016/05/Academia-Writing-Using-Markdown-and-Pandoc.html)
