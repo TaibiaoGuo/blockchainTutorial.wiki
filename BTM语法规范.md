@@ -204,7 +204,7 @@ BTM规范指定BibLaTeX(.bib)作为我们管理文档参考文献的指定格式
   publisher={Taylor \& Francis}
 }
 ```
-我们在BTM正文中只需添加[@saberi2019blockchain]即可引用该文献，并在添加引用的位置添加引用标记。
+我们在BTM正文中只需添加[@saberi2019blockchain]即可引用该文献，BTM在显示时将自动在添加引用的位置添加引用标记。
 > 如果参考文献标签为中文，为保证兼容性，建议手工改为英文标签。
 
 ### 其他
